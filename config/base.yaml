@@ -1,0 +1,19 @@
+seed: 123
+device: cuda:0
+
+output_folder: results
+
+train:
+  batch_size: 8
+  lr: 0.0001
+  epochs: 3
+  step_size: 1
+  gamma: 0.95
+  early_stopping: 0
+  weight_decay: 0.01
+  unetloss_print_weight: 1
+  noise_std: 0.01
+  validate_every: 400
+
+test:
+  batch_size: 8
